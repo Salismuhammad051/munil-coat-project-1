@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://salismuhammad051.github.io/munil-coat-project/sitemap.xml
