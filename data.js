@@ -4,7 +4,7 @@ const MUNIL = {
     name: "Multi-Users Nigeria Limited", brand: "MUNIL COAT", slogan: "Creativity with Passion.",
     // Registration number confirmed by the company contact for this website revision.
     rc: "1390196", staff: 50,
-    whatsapp: "234803968833", whatsappDisplay: "0803968833",
+    whatsapp: "2348039686833", whatsappDisplay: "08039686833",
     phones: [{ tel: "+2348039686833", show: "+234 803 968 6833" }, { tel: "+2349031678363", show: "+234 903 167 8363" }],
     emails: ["munilcoat@yahoo.com", "archiabdul4rill@yahoo.com", "architect4uu@gmail.com"]
   },
